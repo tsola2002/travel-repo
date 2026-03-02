@@ -1,0 +1,6 @@
+about.html
+# images/
+# *.txt
+# in*
+index[0-3].txt
+!index.html
